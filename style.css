@@ -1,0 +1,151 @@
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 15px 30px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-area img {
+    height: 50px;
+    width: 50px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.site-name {
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: left;
+}
+
+.auth-buttons {
+    text-align: right;
+}
+
+.auth-buttons a {
+    padding: 10px 20px;
+    background: #00e6ff;
+    color: #000;
+    border-radius: 10px;
+    margin-left: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.subtitle {
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+/* CAREER CARDS */
+.career-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 30px auto;
+    gap: 20px;
+}
+
+.career-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-size: 1.3em;
+}
+
+.career-card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* LOGIN & SIGNUP FORM */
+form {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #00e6ff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+a {
+    color: #fff;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+    font-size: 1em;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    .auth-buttons {
+        margin-top: 10px;
+    }
+    .career-card {
+        width: 85%;
+    }
+    form {
+        width: 85%;
+    }
+}
+.description-box {
+    margin: 40px auto;
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
